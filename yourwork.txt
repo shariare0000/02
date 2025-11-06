@@ -1,0 +1,93 @@
+🧾 Web Development Level-3 Examination
+📘 Overview
+
+You are required to design and develop a five-page responsive website for a real-world small business or startup — such as a local coffee shop, freelancer portfolio, or eco-friendly product store.
+Each page must contain five meaningful sections, demonstrate HTML5, CSS3/Tailwind/DaisyUI, and basic JavaScript interactivity.
+
+🌐 Scenario
+
+You’ve been hired by a startup named “GreenPulse”, which provides eco-friendly gadgets and lifestyle products.
+They need a fully responsive website to launch their online presence.
+
+You must create a multi-page website that showcases their products, mission, and contact features.
+
+🧱 Page Structure & Requirements
+Page 1: Home Page
+
+Goal: Introduce GreenPulse and attract visitors.
+
+Sections:
+
+Hero Section: Full-width image or carousel with a headline and “Shop Now” button.
+
+About Snapshot: Short introduction of GreenPulse with company mission.
+
+Featured Products: Display 3–4 top products with hover effects.
+
+Testimonials: Real customer reviews with photos or icons.
+
+Footer Section: Navigation links, social media icons, and copyright notice.
+
+Page 2: Products Page
+
+Goal: Display all available eco-products dynamically.
+
+Sections:
+
+Product Filter/Search Bar (JavaScript-based).
+
+Product Grid: Responsive cards (DaisyUI or Tailwind) with hover animations.
+
+Product Details Modal: Click a product to open details (image, price, description).
+
+Add to Cart Functionality: Simple JS localStorage/cart counter.
+
+Pagination or “Load More” Button: Fetch or show more products dynamically.
+
+Page 3: About Us
+
+Goal: Showcase company story and team.
+
+Sections:
+
+Company Story: Timeline or milestone layout.
+
+Vision & Mission: Animated icons or counters.
+
+Team Section: Profile cards with hover flip or tooltip.
+
+Sustainability Impact: Display infographic or animated numbers.
+
+Partners/Certifications: Logos with hover effects.
+
+Page 4: Blog or News
+
+Goal: Share educational content or eco news.
+
+Sections:
+
+Featured Blog Post: Large highlight card.
+
+Blog List Grid: Responsive layout of smaller posts.
+
+Category Filter Buttons: JS filtering functionality.
+
+Newsletter Subscription: Form validation with JavaScript.
+
+Footer CTA: Encourage visitors to follow on social media.
+
+Page 5: Contact Page
+
+Goal: Allow visitors to contact GreenPulse easily.
+
+Sections:
+
+Contact Form: Name, Email, Subject, Message (with JS validation).
+
+Google Maps Embed: Show business location.
+
+Customer Support Section: FAQs with accordion UI.
+
+Live Chat Simulation: JS-powered chat popup (basic front-end only).
+
+Footer with Contact Info: Email, phone, links, etc.
